@@ -3,8 +3,7 @@
 Code and saved aggregate results for the fluorescence classification analyses
 (Q1) in *Analysis of trial-level information in striatal serotonin photometry*.
 Targets are trial outcome, supplied choice preference, and subsequent switching
-of complete wheel/rotation choice. Behavioral choice modeling and functional
-inference are outside this release.
+of complete wheel/rotation choice.
 
 ## Inspect the results
 
@@ -29,7 +28,7 @@ they do not fit models or require raw data. Tables retain unrounded values in
 | Location | Contents |
 |---|---|
 | `src/` | Original loaders, representations, architectures and fitting routines |
-| `scripts/run_*.py` | Original analysis runners and required historical helpers |
+| `scripts/run_*.py` | Original analysis runners and required helpers |
 | `scripts/figures/` | Scripts used for manuscript Figures 1 and 2 |
 | `notebooks/` | Three concise, read-only views of the saved classification results |
 | `tests/` | Synthetic-data checks for splitting, preprocessing, architectures and resume behavior |
@@ -53,8 +52,6 @@ Classical models fit four mice and test the fifth. Neural session-validation
 models fit three, use the next sorted mouse cyclically for early stopping, and
 test the fifth. Seeds 0–4 are averaged within mouse before equal-mouse summaries.
 The initial suite also retains its separately labeled trial-validation variants.
-Preprocessing uses fitting observations only; exact settings are in source and
-frozen manifests.
 
 The five model families are mean-amplitude logistic regression, standardized
 20-component PCA logistic regression, gradient boosting of 14 trace descriptors,
@@ -68,14 +65,13 @@ up to 60 epochs, patience 15, and gradient clipping at 1. The source retains
 suite-specific initialization, validation and checkpoint behavior.
 
 Action outcome/preference windows are `[0,98)`, `[100,198)` and `[0,200)`.
-Collection Table 3 uses `[80,180)`, `[100,200)` and `[0,500)`. Timing follows the
-supplied nominal 500-sample grid from -5 to +20 seconds.
+Collection Table 3 uses `[80,180)`, `[100,200)` and `[0,500)`.
 
 **Draft correction needed:** switching's `current_pre` is `[0,100)` (100 samples,
 approximately -5 to -0.04 s), whereas the draft describes all pre-action inputs
 as 98 samples. This implementation is preserved. Switching uses consecutive
 observed Actions within a recording; preceding full traces can overlap the next
-choice. It should not be interpreted as validated advance prediction.
+choice.
 
 ## Refit with the original inputs
 
@@ -104,35 +100,6 @@ python scripts/run_collection_windows.py --workers 4
 ```
 
 The first six steps preserve the earlier saline outcome fits reused by later
-runners; saline switching fits are similarly reused. The presentation and matched
-pre/post runners are retained for this dependency chain. `run_cnn_inference.py`
-and `run_cnn_trial_signal.py` remain because original runners import their IO
-helpers; their separate historical inference suite is outside the manuscript.
+runners; saline switching fits are similarly reused.
 The initial completed 199-draw label/circular nulls can be refitted separately with
-`python scripts/run_winloss_nulls.py --workers 4 --n-perm 199`. Later stopped null
-analyses are excluded.
-
-## Provenance and interpretation
-
-Model modules match both the working repository and the frozen manifests byte
-for byte. Runners were recovered from commit
-`2ba6b73` of the research repository; the full
-verified commit identifier is recorded in `provenance/release.json`. Original
-line endings are retained where required by recorded checksums. The
-`operator_model.py` filename is retained because it defines the exact CNN encoder;
-operator fitting is not included. Source comments are preserved with the code.
-
-Frozen manifests are provenance records, not resumable caches. Except for removing
-per-trial arrays from the initial fold CSV, numerical evidence is copied unchanged.
-No manuscript models were refitted while preparing this subset. The three review
-notebooks and manuscript-table exporter are new interfaces to saved evidence.
-Manifest pins cover NumPy, scikit-learn and PyTorch; other requirements reflect
-the inspected analysis environment. Exact numerical refits across platforms have
-not been established.
-
-Post-event classification is retrospective. Reference-channel decoding limits
-serotonin specificity; descriptive model/dose/window differences are not formal
-effect tests. AUROC improvement does not imply improved probability estimates.
-Original recording identities/overlap, acquisition timing and subtraction
-conventions require author confirmation. Select the software license and add the
-final manuscript citation and data-access statement before public release.
+`python scripts/run_winloss_nulls.py --workers 4 --n-perm 199`. 
