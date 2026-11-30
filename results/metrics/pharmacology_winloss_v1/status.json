@@ -1,0 +1,8 @@
+{
+  "state": "complete",
+  "tasks": 180,
+  "new_fits": 2040,
+  "reused_saline_cnn_fits": 300,
+  "verified_fold_scores": 2340,
+  "log_loss_publication": "Canonical float64; native cached values verified and retained. See publication_amendment.json."
+}

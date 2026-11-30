@@ -1,0 +1,9 @@
+manuscript_item,analysis,runner,saved_evidence
+Figure 1,Initial post-action outcome,scripts/run_winloss_baseline.py,results/metrics/winloss_baseline/folds.csv
+Table 1,Outcome model definitions,src/deep_baselines.py,src/decoding.py
+Table 1,Block model definitions,src/pharmacology_switching.py,src/cnn_trial_signal.py
+Table 2,Pharmacology post-action outcome,scripts/run_pharmacology_winloss.py,results/metrics/pharmacology_winloss_v1/mouse_scores.csv
+Table 3,Rewarded collection preference windows,scripts/run_collection_windows.py,results/metrics/collection_preference_windows_v1/summary.csv
+Figure 2,Pre/post/full outcome,scripts/run_pharmacology_winloss_full.py,results/metrics/pharmacology_winloss_full_v1/all_windows_mouse_scores.csv
+Table 6,Action-aligned preference,scripts/run_pharmacology_preference.py,results/metrics/pharmacology_preference_v1/summary.csv
+Q1 switching result,Signal and reward/preference comparisons,scripts/run_pharmacology_switching.py,results/metrics/pharmacology_switching_v1/incremental_gains.csv

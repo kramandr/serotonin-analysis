@@ -1,0 +1,8 @@
+{
+  "figure1": {"rows": ["mean_only", "logreg_raw", "hgb_summary", "mlp_session", "cnn_session"], "columns": ["mean"], "values": [[0.436], [0.579], [0.684], [0.591], [0.649]]},
+  "table2": {"rows": [["DLS", "470"], ["DLS", "410"], ["DLS", "subtracted"], ["DMS", "470"], ["DMS", "410"], ["DMS", "subtracted"]], "columns": ["saline", "cit5", "cit10"], "values": [[0.797, 0.764, 0.603], [0.569, 0.532, 0.583], [0.911, 0.840, 0.734], [0.652, 0.783, 0.725], [0.654, 0.734, 0.728], [0.688, 0.773, 0.555]]},
+  "table3": {"rows": ["mean_only", "logreg_raw", "hgb_summary", "mlp", "cnn"], "columns": ["manuscript_m1_4", "bin_0_5", "full_25s"], "values": [[0.447, 0.447, 0.509], [0.554, 0.532, 0.485], [0.600, 0.687, 0.600], [0.568, 0.578, 0.586], [0.558, 0.553, 0.569]]},
+  "figure2": {"rows": ["pre", "post", "full"], "columns": ["mean"], "values": [[0.486], [0.911], [0.894]]},
+  "table6": {"rows": ["mean_only", "logreg_raw", "hgb_summary", "mlp", "cnn"], "columns": ["min", "max"], "values": [[0.413, 0.573], [0.363, 0.594], [0.382, 0.617], [0.411, 0.609], [0.435, 0.557]]},
+  "switching_range": {"rows": ["cnn"], "columns": ["min", "max"], "values": [[0.446, 0.575]]}
+}

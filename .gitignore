@@ -1,0 +1,47 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+*.pt
+*.pth
+*.ckpt
+# Inputs are distributed separately. Only the immutable inventory is public.
+data/raw/*
+!data/raw/.gitkeep
+data/pharmacology/*
+!data/pharmacology/.gitkeep
+data/processed/*
+!data/processed/research_foundation_v1/
+data/processed/research_foundation_v1/*
+!data/processed/research_foundation_v1/source_inventory.csv
+# Never include generated per-trial evidence or training state in a release.
+**/cache/
+**/predictions.csv
+**/*_cache.json
+**/*.lock
+**/*.tmp
+results/figures/*
+!results/figures/.gitkeep
+results/manuscript/
+# Original runners may regenerate historical reports and notebooks.
+docs/*
+!docs/.gitkeep
+notebooks/13_saline_cnn_prepost.ipynb
+
+# Detailed and regenerable evidence remains local.
+results/metrics/*/folds.csv
+!results/metrics/winloss_baseline/folds.csv
+results/metrics/*/run.json
+results/metrics/*/paired_dose_differences.csv
+results/metrics/*/paired_prepost_differences.csv
+results/metrics/*/paired_window_comparisons.csv
+results/metrics/pharmacology_winloss_full_v1/mouse_scores.csv
+provenance/frozen/*/memory_execution_amendment.json
+provenance/frozen/*/runtime_amendment.json
+provenance/frozen/*/six_worker_execution_amendment.json
+provenance/frozen/*/null_runner_io_amendment.json

@@ -1,0 +1,9 @@
+# Preserve bytes referenced by frozen SHA-256 manifests on every platform.
+src/** -text
+scripts/run_*.py -text
+scripts/report_winloss_baseline.py -text
+scripts/figures/*.py -text
+tests/test_*.py -text
+provenance/frozen/** -text
+data/processed/** -text
+results/metrics/** -text

@@ -1,0 +1,58 @@
+{
+  "protocol": "winloss-matched-v1",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 60,
+  "n_trials": 408,
+  "shape": [
+    408,
+    98
+  ],
+  "target": "is_win",
+  "time_bounds": [
+    0.010020040080160442,
+    4.869739478957916
+  ],
+  "data_sha256": "e4a6bef897a1042caa1693d69f16cfc05f1bde42c5eb88bdd883ea3286da0de1",
+  "source_sha256": {
+    "scripts/run_winloss_baseline.py": "39c0d252dbc766ab99acdb02fdec155eaa7880992fcf3dadcd38dcc795a37273",
+    "src/data.py": "b5ad46dda3dd1602b30f5d96b1167b7e98bb88e46d784fc778ab57aafc9ae354",
+    "src/features.py": "0df76077e324c7c85a003b8b5850575077eea97c80e76fdf3ebe6f4b5c424de4",
+    "src/decoding.py": "b7745b3a1c8938ef1536333a82422842cafa2d42bad1429fa505d0b9de4c9543",
+    "src/deep_baselines.py": "9d759bf2e64c6f2482c2865c786624bd31a13cb892ed546aebc70ba973102a7c",
+    "src/operator_model.py": "4c9f5f20a87fd89fee52208c0bed8a060541578d9e781f8b043edcc3b3729ad7",
+    "src/cnn_trial_signal.py": "bbf19a55eaa76ca758e76fc4a2faf8fdd0bb71a926ec114174eef48958961084",
+    "src/trial_inference.py": "02b5c242c835ddb1ab97d1c6ac94cf54c19cc5ddbc0f9221359f04f8e19cbde7"
+  },
+  "versions": {
+    "python": "3.12.8",
+    "numpy": "2.2.2",
+    "sklearn": "1.8.0",
+    "torch": "2.8.0+cpu"
+  },
+  "correction_family": [
+    "mean_only",
+    "logreg_raw",
+    "hgb_summary",
+    "mlp_trial",
+    "mlp_session",
+    "cnn_trial",
+    "cnn_session"
+  ],
+  "permutation_seed": 3103,
+  "neural_training": {
+    "batch": 32,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "patience": 15,
+    "dropout": 0.3,
+    "gradient_clip": 1.0,
+    "min_improvement": 0.0001
+  },
+  "interpretation": "Exploratory reuse of five recordings; circular null assumes stationarity; label null assumes exchangeability. Seed SD is not population uncertainty. Only early-stopping split changes for neural comparisons; historical batch handling preserved."
+}

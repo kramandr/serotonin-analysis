@@ -1,0 +1,355 @@
+{
+  "scope": "Manuscript Q1: fluorescence outcome, preference and subsequent switching classification",
+  "recovery_commit": "2ba6b73ea5834b7263d8e12b0666d2e10bd753fa",
+  "manuscript_sha256": "db16c9cb89e695ca15155a949b30ca6306f065943841bce5e0d525a26af51479",
+  "source_policy": "Recovered analysis source is byte-identical to the recovery commit, with original CRLF restored only where required to match a frozen run hash. Model modules also match the current working files.",
+  "data_policy": "No raw signals, per-trial predictions, training caches, checkpoints or unpublished manuscript are included. The immutable source inventory contains filenames, counts and checksums, including metadata for other experiment families.",
+  "evidence_policy": "Saved summaries and scalar fold results are included. Frozen manifests are provenance records, not resumable caches; original run states do not describe jobs executed in this subset.",
+  "files": {
+    "provenance/frozen/winloss_baseline/manifest.json": {
+      "sha256": "d277c8d4d9c9f407358c953c6035967cb2936e2d3bbee21eac8d42a837293d52",
+      "origin": "results/metrics/winloss_baseline/manifest.json"
+    },
+    "provenance/frozen/matched_neural_prepost_v1/manifest.json": {
+      "sha256": "3f04cc214c968b0d503cbef64095fced3522c515adaf95cc764419f203e021f8",
+      "origin": "results/metrics/matched_neural_prepost_v1/manifest.json"
+    },
+    "provenance/frozen/presentation_experiments_v1/manifest.json": {
+      "sha256": "2bcd2dec795a7ebe69d7a106b31902b222a0d3c97c27771b99e55a5e87ce1a6f",
+      "origin": "results/metrics/presentation_experiments_v1/manifest.json"
+    },
+    "provenance/frozen/saline_cnn_prepost_v1/manifest.json": {
+      "sha256": "8432b1277465d36e350323a3a55617f22687ca28ccb17f6cf3ab323e45c53d0e",
+      "origin": "results/metrics/saline_cnn_prepost_v1/manifest.json"
+    },
+    "provenance/frozen/saline_switch_cnn_v1/manifest.json": {
+      "sha256": "2d3a10a419f937b58d2aacd0625c8676e6dd7db3f000c715abf941389152ccea",
+      "origin": "results/metrics/saline_switch_cnn_v1/manifest.json"
+    },
+    "provenance/frozen/pharmacology_winloss_v1/manifest.json": {
+      "sha256": "e429a47162a87c8ea538aeb8dc9bddf7168fbdbddf7bcc99a7fc79b48f7f0dc2",
+      "origin": "results/metrics/pharmacology_winloss_v1/manifest.json"
+    },
+    "provenance/frozen/pharmacology_winloss_full_v1/manifest.json": {
+      "sha256": "7d247d5af9bd8f4d6514aad2efff5f17b2ea59dcc30237f803e523edea03b0e9",
+      "origin": "results/metrics/pharmacology_winloss_full_v1/manifest.json"
+    },
+    "provenance/frozen/pharmacology_switching_v1/manifest.json": {
+      "sha256": "f7b8b1f344bd08cae6f874148736c959c1d464ca2863473b6626a9cfc170232d",
+      "origin": "results/metrics/pharmacology_switching_v1/manifest.json"
+    },
+    "provenance/frozen/pharmacology_preference_v1/manifest.json": {
+      "sha256": "cc83687273dc11f3ed5f82dcf6b3bd48ed3fc3d52dffdc5e16b212e6fbd49c03",
+      "origin": "results/metrics/pharmacology_preference_v1/manifest.json"
+    },
+    "provenance/frozen/collection_preference_windows_v1/manifest.json": {
+      "sha256": "9e6261d795c5f53b2c9afae291cabc62e9c8431c76ecdd36393f836f8882ef88",
+      "origin": "results/metrics/collection_preference_windows_v1/manifest.json"
+    },
+    "scripts/run_winloss_baseline.py": {
+      "sha256": "39c0d252dbc766ab99acdb02fdec155eaa7880992fcf3dadcd38dcc795a37273",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_winloss_baseline.py",
+      "frozen_sha256": "39c0d252dbc766ab99acdb02fdec155eaa7880992fcf3dadcd38dcc795a37273"
+    },
+    "src/data.py": {
+      "sha256": "b5ad46dda3dd1602b30f5d96b1167b7e98bb88e46d784fc778ab57aafc9ae354",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/data.py",
+      "frozen_sha256": "b5ad46dda3dd1602b30f5d96b1167b7e98bb88e46d784fc778ab57aafc9ae354"
+    },
+    "src/features.py": {
+      "sha256": "0df76077e324c7c85a003b8b5850575077eea97c80e76fdf3ebe6f4b5c424de4",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/features.py",
+      "frozen_sha256": "0df76077e324c7c85a003b8b5850575077eea97c80e76fdf3ebe6f4b5c424de4"
+    },
+    "src/decoding.py": {
+      "sha256": "b7745b3a1c8938ef1536333a82422842cafa2d42bad1429fa505d0b9de4c9543",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/decoding.py",
+      "frozen_sha256": "b7745b3a1c8938ef1536333a82422842cafa2d42bad1429fa505d0b9de4c9543"
+    },
+    "src/deep_baselines.py": {
+      "sha256": "9d759bf2e64c6f2482c2865c786624bd31a13cb892ed546aebc70ba973102a7c",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/deep_baselines.py",
+      "frozen_sha256": "9d759bf2e64c6f2482c2865c786624bd31a13cb892ed546aebc70ba973102a7c"
+    },
+    "src/operator_model.py": {
+      "sha256": "4c9f5f20a87fd89fee52208c0bed8a060541578d9e781f8b043edcc3b3729ad7",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/operator_model.py",
+      "frozen_sha256": "4c9f5f20a87fd89fee52208c0bed8a060541578d9e781f8b043edcc3b3729ad7"
+    },
+    "src/cnn_trial_signal.py": {
+      "sha256": "bbf19a55eaa76ca758e76fc4a2faf8fdd0bb71a926ec114174eef48958961084",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/cnn_trial_signal.py",
+      "frozen_sha256": "bbf19a55eaa76ca758e76fc4a2faf8fdd0bb71a926ec114174eef48958961084"
+    },
+    "src/trial_inference.py": {
+      "sha256": "02b5c242c835ddb1ab97d1c6ac94cf54c19cc5ddbc0f9221359f04f8e19cbde7",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/trial_inference.py",
+      "frozen_sha256": "02b5c242c835ddb1ab97d1c6ac94cf54c19cc5ddbc0f9221359f04f8e19cbde7"
+    },
+    "scripts/run_presentation_experiments.py": {
+      "sha256": "e105bae965d88177e0c77c864d35af75321183614c9973d35cdff5d378a26ce4",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_presentation_experiments.py",
+      "frozen_sha256": "e105bae965d88177e0c77c864d35af75321183614c9973d35cdff5d378a26ce4"
+    },
+    "src/trial_signal.py": {
+      "sha256": "ec3fb0e497ca1a360e3b8b3f485a48319e60ff2d7919f461a8cd18349d210047",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/trial_signal.py",
+      "frozen_sha256": "ec3fb0e497ca1a360e3b8b3f485a48319e60ff2d7919f461a8cd18349d210047"
+    },
+    "scripts/run_saline_cnn_prepost.py": {
+      "sha256": "a6dceb54851643378904a06d5988eb4e25dd650bf2b11ea2af1e54da2d459c23",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_saline_cnn_prepost.py",
+      "frozen_sha256": "a6dceb54851643378904a06d5988eb4e25dd650bf2b11ea2af1e54da2d459c23"
+    },
+    "scripts/run_saline_switch_cnn.py": {
+      "sha256": "87551465869199359b3bd897cca9096710b4b847241de78eb7332c094b43c20b",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_saline_switch_cnn.py",
+      "frozen_sha256": "87551465869199359b3bd897cca9096710b4b847241de78eb7332c094b43c20b"
+    },
+    "scripts/run_pharmacology_winloss.py": {
+      "sha256": "ff92e792e67211378671947a60f450014fde09999e0413db6ad27a54f1bcf114",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_pharmacology_winloss.py",
+      "frozen_sha256": "ff92e792e67211378671947a60f450014fde09999e0413db6ad27a54f1bcf114"
+    },
+    "src/pharmacology_decoding.py": {
+      "sha256": "2085273ab9fa6d4f9752953fabd7682666def568104f5ac5896421c0d3841bb4",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/pharmacology_decoding.py",
+      "frozen_sha256": "2085273ab9fa6d4f9752953fabd7682666def568104f5ac5896421c0d3841bb4"
+    },
+    "scripts/run_pharmacology_winloss_full.py": {
+      "sha256": "30704f38a643af3183a8fd408c83e55ccff0aaa25fb8f454386345c80d59ae4b",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_pharmacology_winloss_full.py",
+      "frozen_sha256": "30704f38a643af3183a8fd408c83e55ccff0aaa25fb8f454386345c80d59ae4b"
+    },
+    "scripts/run_pharmacology_switching.py": {
+      "sha256": "3f2cec19f6b8f9d95212fc2416b6f74877470f334ce76df53140a6e6573e4e39",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_pharmacology_switching.py",
+      "frozen_sha256": "3f2cec19f6b8f9d95212fc2416b6f74877470f334ce76df53140a6e6573e4e39"
+    },
+    "src/pharmacology_switching.py": {
+      "sha256": "aaa942726bcfe09d4ecf37b7e9f9257249dde9f34c730bd9555f51bfd7cd047f",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/pharmacology_switching.py",
+      "frozen_sha256": "aaa942726bcfe09d4ecf37b7e9f9257249dde9f34c730bd9555f51bfd7cd047f"
+    },
+    "scripts/run_pharmacology_preference.py": {
+      "sha256": "c53e56717a9ae5b82524d58aa68a477dd26ed9530d551285ac337cd1d9ba6d40",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_pharmacology_preference.py",
+      "frozen_sha256": "c53e56717a9ae5b82524d58aa68a477dd26ed9530d551285ac337cd1d9ba6d40"
+    },
+    "src/pharmacology_preference.py": {
+      "sha256": "04c42962f98cca4520ce1419504a8074fa12b79101dfef9e7f7d586cdfac0519",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/pharmacology_preference.py",
+      "frozen_sha256": "04c42962f98cca4520ce1419504a8074fa12b79101dfef9e7f7d586cdfac0519"
+    },
+    "scripts/run_cnn_inference.py": {
+      "sha256": "b2d1295a90b0089c5b2321b522b8cbf58b1d624d7d0eacbf6ffeb5ac12988123",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_cnn_inference.py",
+      "frozen_sha256": "b2d1295a90b0089c5b2321b522b8cbf58b1d624d7d0eacbf6ffeb5ac12988123"
+    },
+    "scripts/run_collection_windows.py": {
+      "sha256": "9bf62e9717705cb90a1bd56f14ce389452cc74dcb2a5accc65f437f221343f19",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_collection_windows.py",
+      "frozen_sha256": "9bf62e9717705cb90a1bd56f14ce389452cc74dcb2a5accc65f437f221343f19"
+    },
+    "src/collection_windows.py": {
+      "sha256": "9a45a2b9e76c8cb816d7de0d4d5bed84cdd521bcb76b13b45ae355a1adcaa7ba",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/collection_windows.py",
+      "frozen_sha256": "9a45a2b9e76c8cb816d7de0d4d5bed84cdd521bcb76b13b45ae355a1adcaa7ba"
+    },
+    "src/collection_preference.py": {
+      "sha256": "9344e780fc13f5efb89d9068df8f264a69ba7b054995f931310f7d06698e4bec",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/collection_preference.py",
+      "frozen_sha256": "9344e780fc13f5efb89d9068df8f264a69ba7b054995f931310f7d06698e4bec"
+    },
+    "scripts/run_matched_neural_prepost.py": {
+      "sha256": "bdbaa82e7a2ed7e591f52f5ca756eb5f74635a5dfe7a22d75dd5c7ff9f6eae77",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_matched_neural_prepost.py",
+      "frozen_sha256": null
+    },
+    "scripts/run_winloss_nulls.py": {
+      "sha256": "ea7d4fb8dee8e3df70e8d43c3eb09219d17ac9f14e8c1c72705957a0d40b0639",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_winloss_nulls.py",
+      "frozen_sha256": null
+    },
+    "scripts/report_winloss_baseline.py": {
+      "sha256": "af69cc0ac21baf028e46472fdb1e9575ee8892bbd2f35c8476999dc8f448dc30",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/report_winloss_baseline.py",
+      "frozen_sha256": null
+    },
+    "src/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:src/__init__.py",
+      "frozen_sha256": null
+    },
+    "scripts/run_cnn_trial_signal.py": {
+      "sha256": "7d0c541d8fe4d2fc546480516d20c0a6edb1576ee4a3fb5957593d9f6ef45f48",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:scripts/run_cnn_trial_signal.py",
+      "frozen_sha256": null
+    },
+    "tests/test_winloss_baseline.py": {
+      "sha256": "035784dd885d6a210894c6b7ed139b2450ff1f5a040d8cff9b2c994fb3971f64",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_winloss_baseline.py",
+      "frozen_sha256": null
+    },
+    "tests/test_deep_baselines.py": {
+      "sha256": "20f91af6cef98703f1c35155629dc3d0011047d25480439bbf3d8f5fdab0ce79",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_deep_baselines.py",
+      "frozen_sha256": null
+    },
+    "tests/test_cnn_trial_signal.py": {
+      "sha256": "0ee389e3ab1a7f6a07cb3c10822d9450b5019c16a4a026d20050cc4b9bd0f2aa",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_cnn_trial_signal.py",
+      "frozen_sha256": null
+    },
+    "tests/test_pharmacology_decoding.py": {
+      "sha256": "1cd26e6daa3ca54923559d2f99f0f10d19cde588007519ac8d412a325062723b",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_pharmacology_decoding.py",
+      "frozen_sha256": null
+    },
+    "tests/test_pharmacology_switching.py": {
+      "sha256": "107713d41573a440aca5ac18964c28e15cc78bd20962e96e3224dc3fc867f0e1",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_pharmacology_switching.py",
+      "frozen_sha256": null
+    },
+    "tests/test_pharmacology_preference.py": {
+      "sha256": "467f22fa397b66234f66aa497f490f6ce4e98f68daad3376601906ff74207b8a",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_pharmacology_preference.py",
+      "frozen_sha256": null
+    },
+    "tests/test_collection_windows.py": {
+      "sha256": "efe334acd158182d4ab7a4b73e82562fc0cd60992820cad0166686664b4220e5",
+      "origin": "git:2ba6b73ea5834b7263d8e12b0666d2e10bd753fa:tests/test_collection_windows.py",
+      "frozen_sha256": null
+    },
+    "results/metrics/winloss_baseline/summary.csv": {
+      "sha256": "9af866ba29399529902829e2ab75ea6977517858dbc648bc00876e8eb9eef752",
+      "origin": "results/metrics/winloss_baseline/summary.csv"
+    },
+    "results/metrics/winloss_baseline/status.json": {
+      "sha256": "3b6a7fffd6c39519783c9dc9d71f4ce67b37624dd2794b7a352ecdfc1c84d560",
+      "origin": "results/metrics/winloss_baseline/status.json"
+    },
+    "results/metrics/winloss_baseline/validation_differences.csv": {
+      "sha256": "75fa3cf4f25952d852dba775bbc89d0e08b8654f0c0e6321503a169182d5699c",
+      "origin": "results/metrics/winloss_baseline/validation_differences.csv"
+    },
+    "results/metrics/winloss_baseline/label_null.npy": {
+      "sha256": "8a28e4fa4a3f594bdc2eb76b5bd3a2e71fb0c1f2cd43d766f3549d80c6260d98",
+      "origin": "results/metrics/winloss_baseline/label_null.npy"
+    },
+    "results/metrics/winloss_baseline/circular_null.npy": {
+      "sha256": "ebf18af2951d1ce27aaa87836987f15406fae5b512665b49abafffe482933bb4",
+      "origin": "results/metrics/winloss_baseline/circular_null.npy"
+    },
+    "results/metrics/winloss_baseline/label_columns.json": {
+      "sha256": "9efcea5aec6f9b71094286850ad39c7d048613fb163bc6ccfc2b187c5c85759e",
+      "origin": "results/metrics/winloss_baseline/label_columns.json"
+    },
+    "results/metrics/winloss_baseline/circular_columns.json": {
+      "sha256": "9efcea5aec6f9b71094286850ad39c7d048613fb163bc6ccfc2b187c5c85759e",
+      "origin": "results/metrics/winloss_baseline/circular_columns.json"
+    },
+    "results/metrics/pharmacology_winloss_v1/summary.csv": {
+      "sha256": "c4a0a2914d84af5805a730cff5511b001bedf06680e3344b019768f0a282bc8d",
+      "origin": "results/metrics/pharmacology_winloss_v1/summary.csv"
+    },
+    "results/metrics/pharmacology_winloss_v1/mouse_scores.csv": {
+      "sha256": "5ccfa5484bbefd7bd215cf14403694d22342c13d58d8d1f3d63a5a0ac31a400b",
+      "origin": "results/metrics/pharmacology_winloss_v1/mouse_scores.csv"
+    },
+    "results/metrics/pharmacology_winloss_v1/cohort_counts.csv": {
+      "sha256": "5a51de9f91c15962bc7d541867d9932f899cde712cdbc4c1c1ca56cbe6bbc4ec",
+      "origin": "results/metrics/pharmacology_winloss_v1/cohort_counts.csv"
+    },
+    "results/metrics/pharmacology_winloss_v1/status.json": {
+      "sha256": "e86106e35d7730ef9d58a24e2acfb94725902b0e42f7bdc5f513769705e295c1",
+      "origin": "results/metrics/pharmacology_winloss_v1/status.json"
+    },
+    "results/metrics/pharmacology_winloss_full_v1/summary.csv": {
+      "sha256": "bda79af0a101e236714cdfde11504efa6f373017af0e09a304af9c07425332c8",
+      "origin": "results/metrics/pharmacology_winloss_full_v1/summary.csv"
+    },
+    "results/metrics/pharmacology_winloss_full_v1/all_windows_mouse_scores.csv": {
+      "sha256": "bd88d0b160df81e44ce1ed7fb95a434611dd14ee753914bb2e8592bcd7421b95",
+      "origin": "results/metrics/pharmacology_winloss_full_v1/all_windows_mouse_scores.csv"
+    },
+    "results/metrics/pharmacology_winloss_full_v1/status.json": {
+      "sha256": "bb5c6868ad1776022f13e13b8ec3774a7a7225d9debb1c58003621c0c6d54b21",
+      "origin": "results/metrics/pharmacology_winloss_full_v1/status.json"
+    },
+    "results/metrics/pharmacology_switching_v1/summary.csv": {
+      "sha256": "712662287ddd464c3843c82e3aea4a15eb4357db21c14facaf071927653445c5",
+      "origin": "results/metrics/pharmacology_switching_v1/summary.csv"
+    },
+    "results/metrics/pharmacology_switching_v1/mouse_scores.csv": {
+      "sha256": "5b55118d2c239fca0dcdb35d7f6d76d9f1229b0cca60ca5c97906f922f62aba8",
+      "origin": "results/metrics/pharmacology_switching_v1/mouse_scores.csv"
+    },
+    "results/metrics/pharmacology_switching_v1/cohort_counts.csv": {
+      "sha256": "8a0358319164ee36c5e3b907d6b4d8ed223a504319b3bb7176114daafe19dcd0",
+      "origin": "results/metrics/pharmacology_switching_v1/cohort_counts.csv"
+    },
+    "results/metrics/pharmacology_switching_v1/incremental_gains.csv": {
+      "sha256": "e119a5b9098b069f73d289167dd26bc4b59f28d2a5b49fab3a6c6119caf080bb",
+      "origin": "results/metrics/pharmacology_switching_v1/incremental_gains.csv"
+    },
+    "results/metrics/pharmacology_switching_v1/status.json": {
+      "sha256": "8a9179904807d25309f2853d234126507ffd458b94749c5ac40c6378ae818a1c",
+      "origin": "results/metrics/pharmacology_switching_v1/status.json"
+    },
+    "results/metrics/pharmacology_preference_v1/summary.csv": {
+      "sha256": "dde8126bd7596a2284533ee06cb21fc8d8a9a14bd4a008730e2d2a0d2e9b4cb5",
+      "origin": "results/metrics/pharmacology_preference_v1/summary.csv"
+    },
+    "results/metrics/pharmacology_preference_v1/mouse_scores.csv": {
+      "sha256": "605b3bbb2b3cd22410dd15fb0d30dec6b1b5af75804854bb364ed64a09597153",
+      "origin": "results/metrics/pharmacology_preference_v1/mouse_scores.csv"
+    },
+    "results/metrics/pharmacology_preference_v1/cohort_counts.csv": {
+      "sha256": "eb686c8faf8b465a4f38eb7e5d536b3e38ae0ee86b0a8805902a0793df54fd27",
+      "origin": "results/metrics/pharmacology_preference_v1/cohort_counts.csv"
+    },
+    "results/metrics/collection_preference_windows_v1/summary.csv": {
+      "sha256": "2ad70163e1211d6cbfea3015c4fb0979a657bd878de5b90359b024573005fbfc",
+      "origin": "results/metrics/collection_preference_windows_v1/summary.csv"
+    },
+    "results/metrics/collection_preference_windows_v1/mouse_scores.csv": {
+      "sha256": "dcfe8162d1286c8b0866697f20a907182c6d7665373724dbcf5b9c374f73157b",
+      "origin": "results/metrics/collection_preference_windows_v1/mouse_scores.csv"
+    },
+    "results/metrics/collection_preference_windows_v1/cohort_counts.csv": {
+      "sha256": "82b5b0035012ec2c8a9c52bf46df9e5248a9e15c55fc3c1143874a32574d787c",
+      "origin": "results/metrics/collection_preference_windows_v1/cohort_counts.csv"
+    },
+    "results/metrics/collection_preference_windows_v1/windows.csv": {
+      "sha256": "5d76476e461405f1bcba4d21b0150dd37267f143b07e9d9c43fe2bbd3e1442db",
+      "origin": "results/metrics/collection_preference_windows_v1/windows.csv"
+    },
+    "results/metrics/winloss_baseline/folds.csv": {
+      "sha256": "ea6ac1fe7d6d56587e01e44b356614add3db336df02db677b32a123d755d241f",
+      "origin": "results/metrics/winloss_baseline/folds.csv",
+      "source_sha256": "5abcca37471ea27b6765f9ace7239e73dcd6908847a74b378516ccf06d4ad433",
+      "transformation": "Removed per-trial scores and test_indices columns; retained all scalar fold results."
+    },
+    "results/metrics/deep_baseline_folds.csv": {
+      "sha256": "82c17e97aba866c9ca187c03248a2df3c30a7679c5b38caa7bd51b1db0e3946c",
+      "origin": "results/metrics/deep_baseline_folds.csv"
+    },
+    "data/processed/research_foundation_v1/source_inventory.csv": {
+      "sha256": "011d6d43e68fdc5eb41dfe06cdc4b85d6d6124b4a9bbac78960e653d14d424ff",
+      "origin": "data/processed/research_foundation_v1/source_inventory.csv"
+    },
+    "provenance/frozen/pharmacology_winloss_v1/publication_amendment.json": {
+      "sha256": "6817b0c0243bb750ecef8f06e9942175fe25e3131b9f53d51291651e00062101",
+      "origin": "results/metrics/pharmacology_winloss_v1/publication_amendment.json"
+    },
+    "scripts/figures/plot_initial_outcome_manuscript.py": {
+      "sha256": "c43faa66d033cd227633a24a01691a2714f1a652d4ab06a752b904f23491f792",
+      "origin": "scripts/reporting/plot_initial_outcome_manuscript.py"
+    },
+    "scripts/figures/plot_saline_dls_subtracted_windows.py": {
+      "sha256": "31887cdfb5c2ce2545adce4fe25e20e269f33e88eb6d8574c361970cf862724e",
+      "origin": "scripts/reporting/plot_saline_dls_subtracted_windows.py"
+    }
+  }
+}

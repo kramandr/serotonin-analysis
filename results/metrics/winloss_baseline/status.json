@@ -1,0 +1,8 @@
+{
+  "observed_complete": true,
+  "requested_permutations": 199,
+  "complete_permutations": {
+    "label": 199,
+    "circular": 199
+  }
+}
